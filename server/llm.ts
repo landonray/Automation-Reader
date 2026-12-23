@@ -1,4 +1,4 @@
-const LLM_GATEWAY_URL = "https://llm-gateway.replit.app";
+const LLM_GATEWAY_URL = "https://llmgateway.landonray.com";
 const LLM_GATEWAY_API_KEY = process.env.LLM_GATEWAY_API_KEY || "";
 const DEFAULT_MODEL = "gemini-2.5-flash";
 

@@ -10,7 +10,7 @@ GET /api/v1/models
 Returns all available models with their provider and pricing information.
 
 ### Example Request
-curl https://llm-gateway.replit.app/api/v1/models \
+curl https://llmgateway.landonray.com/api/v1/models \
   -H "Authorization: Bearer YOUR_API_KEY"
 
 ### Example Response
@@ -33,7 +33,7 @@ POST /api/v1/chat/completions
 Send a chat completion request. The gateway routes to the correct provider based on the model you specify.
 
 ### Example Request
-curl -X POST https://llm-gateway.replit.app/api/v1/chat/completions \
+curl -X POST https://llmgateway.landonray.com/api/v1/chat/completions \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -173,4 +173,4 @@ Prices shown per 1M tokens (input / output).
 | imagen-4.0-generate-001 | gemini | $0.03 |
 
 ## Base URL
-https://llm-gateway.replit.app
+https://llmgateway.landonray.com
